@@ -1,0 +1,118 @@
+.res-nav-bar-show{
+    width: 100%;
+    position: absolute;
+    height: 100%;
+    bottom: -125px;
+    display: none;
+    /* z-index: 1000; */
+    animation: appear 0.4s;
+    transform-origin: top;
+}
+
+.res-nav-bar-hide{
+    display: none;
+    overflow: hidden;
+}
+
+@keyframes appear {
+    from{
+        transform: scaleY(0);
+    }
+    to{
+        transform: scaleY(1);
+    }
+}
+
+.res-nav-bar-show .res-nav-bar-content{
+    width: 100%;
+    margin: auto;
+    max-width: 1170px;
+    padding: 30px 65px;
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.res-nav-bar-show .res-nav-bar-content .res-nav-bar-content-icon{
+    display: flex;
+    align-items: center;
+    margin-bottom: 7px;
+    color: #44566c;
+    text-decoration: none;
+    transition: linear 0.15s;
+}
+
+.res-nav-bar-show .res-nav-bar-content a:hover{
+    color: #1b74e4;
+}
+
+.res-nav-bar-show .res-nav-bar-content .active{
+    color: #1b74e4;
+}
+
+.res-nav-bar-show .res-nav-bar-content .res-nav-bar-content-icon img{
+    margin-right: 8px;
+    width: 20px;
+    height: 18px;
+}
+
+.res-nav-bar-show .dark{
+    background: #1d1d1d;
+    transition: linear 0.15s;  
+    box-shadow: 0px 6px 6px rgba(238, 238, 238, 0.2);
+}
+
+.res-nav-bar-show .light{
+    background: white;
+    transition: linear 0.15s;
+}
+
+.res-nav-bar-show .dark .res-nav-bar-content-icon img{
+    filter: invert(100%);
+    transition: linear 0.15s;
+}
+
+.res-nav-bar-show .dark .res-nav-bar-content-icon{
+    color: white;
+}
+
+.res-nav-bar-show .dark .active{
+    color: #1b74e4;
+}
+
+@media screen and (max-width: 1365px){
+    .res-nav-bar-show{
+        display: block;
+    }
+}
+
+@media screen and (max-width: 1200px){
+    .res-nav-bar-show .res-nav-bar-content{        
+        max-width: 950px;
+    }
+}
+
+@media screen and (max-width: 990px){
+    .res-nav-bar-show .res-nav-bar-content{        
+        max-width: 700px;
+    }
+}
+
+@media screen and (max-width: 766px){
+    .res-nav-bar-show{
+        bottom: -90px;
+    }
+
+    .res-nav-bar-show .res-nav-bar-content{        
+        max-width: 480px;
+    }
+}
+
+@media screen and (max-width: 576px){
+    .res-nav-bar-show .res-nav-bar-content{        
+        max-width: 520px;
+        width: 90%;
+    }
+}

@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.resume{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.resume .resume-content{
+    width: 100%;
+    max-width: 1350px;
+    display: grid;
+    grid-template-columns: 3fr 7fr 1.5fr;
+    gap: 25px;
+}
+
+@media screen and (max-width: 1365px){
+    .resume .resume-content{
+        grid-template-columns: 3fr 7fr;
+        max-width: 1250px;
+        width: 96%;
+    }
+}
+
+@media screen and (max-width: 1070px){
+    .resume .resume-content{
+        display: flex;
+        flex-direction: column;
+        max-width: 1300px;
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 760px){
+    .resume{
+        position: static;
+    }
+}
+
+@media screen and (max-width: 840px){
+    .resume-desc .resume-desc-list{
+        grid-template-columns: 1fr;
+    }
+}

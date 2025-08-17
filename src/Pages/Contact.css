@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contact{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.contact .contact-content{
+    width: 100%;
+    max-width: 1350px;
+    display: grid;
+    grid-template-columns: 3fr 7fr 1.5fr;
+    gap: 25px;
+}
+
+@media screen and (max-width: 1365px){
+    .contact .contact-content{
+        grid-template-columns: 3fr 7fr;
+        max-width: 1250px;
+        width: 96%;
+    }
+}
+
+@media screen and (max-width: 1070px){
+    .contact .contact-content{
+        display: flex;
+        flex-direction: column;
+        max-width: 1300px;
+        width: 80%;
+    }
+}

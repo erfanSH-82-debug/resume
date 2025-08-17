@@ -1,0 +1,49 @@
+.split-screen {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+  }
+  
+  .left-panel,
+  .right-panel {
+    width: 50%;
+    height: 100%;
+    background-color: black;
+    animation: slide-out 1s ease forwards;
+  }
+  
+  .left-panel {
+    animation-delay: 0s;
+  }
+  
+  .right-panel {
+    animation-delay: 0.1s;
+  }
+  
+  /* انیمیشن حرکت پنل‌ها */
+  @keyframes slide-out {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
+  .right-panel {
+    animation-name: slide-out-right;
+  }
+  
+  /* پنل راست به راست حرکت می‌کند */
+  @keyframes slide-out-right {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }

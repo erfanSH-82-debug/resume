@@ -1,0 +1,211 @@
+.contact-desc{
+    background-color: white;
+    border-radius: 14px;
+    padding-top: 50px;
+    transition: linear 0.15s;
+    margin-bottom: 27px;
+    transition: linear 0.15s;
+}
+
+.contact-desc.dark{
+    background-color: #000000;
+    transition: linear 0.15s;
+}
+
+.contact-desc.dark .contact-desc-header h1,
+.contact-desc.dark .contact-desc-form h2,
+.contact-desc.dark .contact-desc-form h2 span,
+.contact-desc.dark .contact-desc-form button{
+    color: white;
+    transition: linear 0.15s;
+}
+
+.contact-desc.dark .contact-desc-form{
+    background-color: #0d0d0d;
+    transition: linear 0.15s;
+}
+
+.contact-desc.dark .contact-desc-form button{
+    border: 1px solid #3d4c60;
+    transition: linear 0.15s;
+}
+
+.contact-desc.dark .contact-desc-form label{
+    color: #9b9b9b;
+    transition: linear 0.15s;
+}
+
+.contact-desc.dark .contact-desc-form input,
+.contact-desc.dark .contact-desc-form textarea{
+    background-color: #0d0d0d;
+    color: white;
+}
+
+.contact-desc.dark .contact-desc-invalid,
+.contact-desc.dark .contact-desc-valid{
+    color: #9d9d9d;
+}
+
+.contact-desc.dark .contact-desc-form button:hover{
+    border: 1px solid #1967c9;
+    background-color: #0d0d0d;
+}
+
+.contact-desc .contact-desc-header div{
+    width: 200px;
+    padding: 1.5px 0;
+    background-color: blue;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.contact-desc .contact-desc-header{
+    display: flex;
+    align-items: center;
+    width: 93%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.contact-desc .contact-desc-header h1{
+    margin-right: 35px;
+    font-size: 40px;
+}
+
+.contact-desc .contact-desc-form{
+    width: 93%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: #f8fbfb;
+    padding: 30px;
+    position: relative;
+}
+
+.contact-desc .contact-desc-form h2{
+    width: 84%;
+    line-height: 45px;
+    margin-bottom: 30px;
+}
+
+.contact-desc .contact-desc-form h2 span{
+    color: #44566c;
+}
+
+.contact-desc .contact-desc-form input,
+.contact-desc .contact-desc-form textarea{
+    border: none;
+    background-color: #f8fbfb;
+    border-bottom: 1px solid #cecfcf;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-form input:focus,
+.contact-desc .contact-desc-form textarea:focus{
+    outline: none;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-form textarea{
+    max-width: max-content;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-form label{
+    color: #516276;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-form #lable-clicked-1,
+.contact-desc .contact-desc-form #lable-clicked-2,
+.contact-desc .contact-desc-form #lable-clicked-3{
+    color: #fe7878;
+    margin-bottom: 20px;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-form button{
+    width: max-content;
+    padding: 13px 27px;
+    border-radius: 7px;
+    border: 1px solid #5a6a7d;
+    background-color: inherit;
+    cursor: pointer;
+    transition: linear 0.15s;
+    font-size: 17px;
+}
+
+.contact-desc .contact-desc-form .span-none{
+    display: none;
+}
+
+.contact-desc .contact-desc-form .span{
+    display: block;
+    color: #df4b4b;
+}
+
+.contact-desc .contact-desc-form div{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+
+.contact-desc .contact-desc-form button:hover{
+    background-color: #037fff;
+    color: #fff;
+    border: 1px solid #037fff;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-valid-none,
+.contact-desc .contact-desc-invalid-none{
+    display: none;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-valid{
+    border: 2px solid #46b450;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-invalid{
+    border: 2px solid #ffb900;
+    transition: linear 0.15s;
+}
+
+.contact-desc .contact-desc-invalid,
+.contact-desc .contact-desc-valid{
+    padding: 7px 15px;
+    width: 90%;
+    margin: auto;
+    transition: linear 0.15s;
+    margin-top: 20px;
+}
+
+.contact-desc .contact-desc-footer{
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.contact-desc.dark .contact-desc-footer{
+    background-color: #0d0d0d;
+}
+
+.contact-desc.dark .contact-desc-footer p{
+    color: #9e9e9e;
+}
+
+.contact-desc .contact-desc-footer p{
+    display: flex;
+    justify-content: center;
+    color: #4e5f74;
+}
+
+.contact-desc .contact-desc-footer p span{
+    margin-left: 5px;
+    color: #fa6e6e;
+}

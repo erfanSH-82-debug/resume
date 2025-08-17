@@ -1,0 +1,105 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.menu{
+    background-color: white;
+    border-radius: 14px;
+    position: sticky;
+    top: 150px;
+    transition: linear 0.15s;
+    height: 560px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu.dark{
+    background-color: #0d0d0d;
+}
+
+.menu.dark .menu-link{
+    background-color: #212425;
+}
+
+.menu.dark .menu-link.active{
+    background-color: #037fff;
+    transition: linear 0.15;
+}
+
+.menu.dark .menu-link.active span{
+    color: white;
+    transition: linear 0.15;
+}
+
+.menu.dark .menu-link.active img{
+    filter: invert(100%);
+    transition: linear 0.15;
+}
+
+.menu.dark .menu-link span{
+    color: #a6a6a6;
+}
+
+.menu.dark .menu-link img{
+    filter: invert(60%);
+}
+
+.menu .menu-link{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f3f6f6;
+    padding: 10px 17px;
+    margin: 5px 0;
+    border-radius: 10px;
+    color: #536478;
+    text-decoration: none;
+    transition: linear 0.15;
+    width: 100px;
+}
+
+.menu .menu-link:hover span{
+    transition: linear 0.15;
+    color: white;
+}
+
+.menu .menu-link:hover{
+    background-color: #037fff;
+    transition: linear 0.15;
+}
+
+.menu .menu-link:hover img{
+    filter: invert(100%);
+    transition: linear 0.15;
+}
+
+.menu .menu-link img{
+    width: 50px;
+    filter: invert(20%);
+    transition: linear 0.15;
+}
+
+.menu .active{
+    background-color: #037fff;
+    transition: linear 0.15;
+}
+
+.menu .active span{
+    color: white;
+    transition: linear 0.15;
+}
+
+.menu .active img{
+    filter: invert(100%);
+    transition: linear 0.15;
+}
+
+@media screen and (max-width: 1365px){
+    .menu{
+        display: none;
+    }
+}

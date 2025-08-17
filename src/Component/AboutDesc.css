@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.profile-desc{
+    background-color: white;
+    border-radius: 14px;
+    padding-top: 50px;
+    transition: linear 0.15s;
+    margin-bottom: 27px;
+}
+
+.profile-desc.dark{
+    background-color: black;
+    transition: linear 0.15s;
+}
+
+.profile-desc .profile-desc-header div{
+    width: 200px;
+    padding: 1.5px 0;
+    background-color: rgb(0, 0, 255);
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.profile-desc .profile-desc-list #profile-desc-list-item-2,
+.profile-desc .profile-desc-list #profile-desc-list-item-3{
+    background-color: #eef5fa;
+}
+
+.profile-desc .profile-desc-list #profile-desc-list-item-4{
+    background-color: #fff4f4;
+}
+
+.profile-desc.dark .profile-desc-header h1,
+.profile-desc.dark .profile-desc-list .profile-desc-list-title,
+.profile-desc.dark .profile-desc-list .profile-desc-list-item .profile-desc-list-item-info h3{
+    color: white;
+    transition: linear 0.15s;
+}
+
+.profile-desc.dark p,
+.profile-desc.dark .profile-desc-list .profile-desc-list-item .profile-desc-list-item-info p{
+    color: #d6d6d6;
+    transition: linear 0.15s;
+}
+
+.profile-desc.dark .profile-desc-list #profile-desc-list-item-1,
+.profile-desc.dark .profile-desc-list #profile-desc-list-item-2,
+.profile-desc.dark .profile-desc-list #profile-desc-list-item-3,
+.profile-desc.dark .profile-desc-list #profile-desc-list-item-4{
+    border: 1px solid #141617;
+    background-color: black;
+    transition: linear 0.15s;
+}
+
+.profile-desc .profile-desc-header{
+    display: flex;
+    align-items: center;
+    width: 93%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.profile-desc .profile-desc-header h1{
+    margin-right: 35px;
+    font-size: 40px;
+}
+
+.profile-desc p{
+    font-size: 17px;
+    line-height: 30px;
+    width: 93%;
+    margin: auto;
+}
+
+.profile-desc .profile-desc-list{
+    font-size: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    width: 93%;
+    margin: 37px auto;
+}
+
+.profile-desc .profile-desc-list .profile-desc-list-title{
+    margin-bottom: 20px;
+}
+
+.profile-desc .profile-desc-list .profile-desc-list-item{
+    display: flex;
+    border-radius: 10px;
+    padding: 20px 27px;
+}
+
+.profile-desc .profile-desc-list .profile-desc-list-item .profile-desc-list-item-img img{
+    width: 40px;
+    margin-right: 10px;
+}
+
+.profile-desc .profile-desc-list .profile-desc-list-item .profile-desc-list-item-info p{
+    color: #56677b;
+}
+
+.profile-desc .profile-desc-client{
+    background-color: #f8fbfb;
+    padding: 40px;
+}
+
+.profile-desc .profile-desc-client{
+    padding: 30px;
+    background-color: #f8fbfb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: linear 0.15s;
+}
+
+.profile-desc.dark .profile-desc-client{
+    background-color: #0d0d0d;
+    transition: linear 0.15s;
+}
+
+.profile-desc .profile-desc-client h1{
+    margin-bottom: 40px;
+    transition: linear 0.15s;
+}
+
+.profile-desc.dark .profile-desc-client h1{
+    color: white;
+    transition: linear 0.15s;
+}
+
+.profile-desc .profile-desc-footer{
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-desc .profile-desc-footer p{
+    display: flex;
+    justify-content: center;
+    color: #4e5f74;
+}
+
+.profile-desc .profile-desc-footer p span{
+    margin-left: 5px;
+    color: #fa6e6e;
+}

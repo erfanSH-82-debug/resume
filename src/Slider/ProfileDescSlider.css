@@ -1,0 +1,37 @@
+    .profile-slider{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .profile-slider-container{
+        width: 100%;
+        max-width: 700px;
+        display: flex;
+        justify-content: center;
+        
+    }
+
+    .profile-slider-container-content{
+        width: 80%;
+        cursor: pointer;
+    }
+
+    .profile-slider-container-content img{
+        width: 90px;
+        height: 60px;
+    }
+
+    @media screen and (max-width: 700px){
+        .slick-initialized .slick-slide{
+            display: flex !important;
+            justify-content: center !important;
+        }
+        
+        .profile-slider-container{
+            max-width: 550px;
+        }
+        .profile-desc .profile-desc-footer p{
+            font-size: 15px;
+        }
+    }

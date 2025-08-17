@@ -1,0 +1,6 @@
+.app.light{
+    background-image: linear-gradient(to right , #f2d1ec , #ecddf2 , #e1e8f0 , #dcf6ed , #d8f1ee);
+  }
+.app.dark{
+    background-image: linear-gradient(to right , #0d1225 , #1c1425 , #482432 , #23152e , #070b26);
+}

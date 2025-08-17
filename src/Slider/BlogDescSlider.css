@@ -1,0 +1,85 @@
+    .blog-slider {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .blog-slider.dark .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items h3 a {
+        color: white;
+    }
+
+    .blog-slider.dark .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items {
+        background-color: #0d0d0d !important;
+        border: 1px solid #1c1f20;
+    }
+
+    .blog-slider.dark .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items p {
+        color: #9b9b9b;
+    }
+
+    .blog-slider .blog-slider-container {
+        width: 100%;
+        max-width: 800px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content {
+        width: 100%;
+        cursor: pointer;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content img {
+        margin: auto;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        transition: linear 0.15s;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items {
+        text-align: start;
+        width: min-content !important;
+        background-color: #eef5fa;
+        margin: 10px 15px;
+        border-radius: 12px;
+        padding: 22px;
+        transition: linear 0.15s;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items:hover img {
+        transform: scale(1.02);
+        transition: linear 0.15s;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items:nth-child(odd) {
+        background-color: #eef5fa;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items:nth-child(even) {
+        background-color: #fff4f4;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items a {
+        text-decoration: none;
+        color: inherit;
+        transition: linear 0.15s;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items p {
+        margin-bottom: 10px;
+        font-size: 15px;
+    }
+
+    .blog-slider .blog-slider-container .blog-slider-container-content .blog-slider-container-content-items h3 a:hover {
+        color: #037fff;
+        transition: linear 0.15s;
+    }
+
+    .center {
+        text-align: center;
+    }
+
+    .blog-desc {
+        position: static;
+    }

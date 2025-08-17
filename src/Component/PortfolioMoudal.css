@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.moudal{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    height: 100vh;
+    align-items: center;
+    z-index: 25;
+    transition: linear 0.15s;
+}
+.moudal.dark .moudal-content{
+    background-color: #323232;
+    transition: linear 0.15s;
+}
+
+.moudal.dark .moudal-content .moudal-content-info p{
+    color: white;
+    transition: linear 0.15s;
+}
+
+.moudal.dark .moudal-content .moudal-content-info p img{
+    filter: invert(100%);
+    transition: linear 0.15s;
+}
+
+.moudal.dark .moudal-content .moudal-content-desc p{
+    color: #989898;
+}
+
+.moudal .moudal-content{
+    width: 100%;
+    max-width: 55%;
+    background-color: white;
+    padding: 35px;
+    height: 80%;
+    border-radius: 20px;
+    position: absolute;
+    top: 10%;
+    left: 23%;
+    overflow-y: scroll;
+    transition: linear .5s;
+    animation: close .8s; 
+    transition: linear 0.15s;
+}
+
+@keyframes close {
+    from{
+        top: -40%;
+    }
+    to{
+        top: 10%;
+    }
+}
+
+.moudal .moudal-content .moudal-content-header{
+    display: flex;
+    justify-content: center;
+    color: #fa5252;
+    margin-bottom: 30px;
+}
+
+.moudal .moudal-content .moudal-content-info{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.moudal .moudal-content .moudal-content-info p{
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+}
+
+.moudal .moudal-content .moudal-content-info p img{
+    width: 20px;
+    margin-right: 7px;
+}
+
+.moudal .moudal-content .moudal-content-info p a{
+    color: inherit;
+    transition: linear 0.15s;
+    text-decoration: none;
+}
+
+.moudal .moudal-content .moudal-content-info p a:hover{
+    color: #fa5252;
+    transition: linear 0.15s;
+}
+
+.moudal .close-btn{
+    position: absolute;
+    right: 15%;
+    top: 15%;
+    padding: 8px;
+    border-radius: 50%;
+    border: 1px solid white;
+    cursor: pointer;
+    transition: linear 0.15s;
+}
+
+.moudal .close-btn:hover{
+    transform: rotate(90deg);
+    transition: linear 0.15s;
+}
+
+.moudal .moudal-content .moudal-content-desc{
+    margin-top: 20px;
+}
+
+.moudal .moudal-content .moudal-content-desc p{
+    color: #485a6f;
+    font-size: 19px;
+    line-height: 30px;
+}
+
+.moudal .moudal-content .moudal-content-image{
+    width: 100%;
+    margin-top: 25px;
+}
+
+.moudal .moudal-content .moudal-content-image img{
+    width: 100%;
+    border-radius: 14px;
+}
+@media screen and (max-width: 1245px){
+    .moudal .moudal-content .moudal-content-info{
+        display: flex;
+        flex-direction: column;
+        font-size: 15px;
+    }
+    .moudal .close-btn{
+        right: 5%;
+        z-index: 2;
+    }
+}
+
+@media screen and (max-width: 508px){
+    .moudal .moudal-content .moudal-content-info p{
+        display: flex;
+        flex-direction: column;
+    }
+}

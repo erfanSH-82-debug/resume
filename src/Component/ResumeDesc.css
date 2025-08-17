@@ -1,0 +1,366 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.resume-desc .resume-desc-header div{
+    width: 200px;
+    padding: 1.5px 0;
+    background-color: blue;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.resume-desc{
+    background-color: white;
+    border-radius: 14px;
+    padding-top: 50px;
+    transition: linear 0.15s;
+    margin-bottom: 27px;
+}
+
+.resume-desc.dark,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-1,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-2,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-3,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-4,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-5,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-6{
+    background-color: black;
+    transition: linear 0.15s;
+}
+
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-1,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-2,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-3,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-4,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-5,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-6{
+    border: 1px solid #141617;
+    transition: linear 0.15s;
+}
+
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-1 h3,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-2 h3,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-3 h3,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-4 h3,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-5 h3,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-6 h3{
+    color: white;
+    transition: linear 0.15s;
+}
+
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-1 h3 span,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-2 h3 span,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-3 h3 span,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-4 h3 span,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-5 h3 span,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-6 h3 span{
+    color: #a2a2a2;
+    transition: linear 0.15s;
+}
+
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-1 p,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-2 p,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-3 p,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-4 p,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-5 p,
+.resume-desc.dark .resume-desc-information #resume-desc-information-item-6 p{
+    color: #a2a2a2;
+    transition: linear 0.15s;
+}
+
+.resume-desc.dark .resume-desc-information-desc-content-item-3-item-info p{
+    color: white;
+}
+
+.resume-desc.dark .resume-desc-header h1,
+.resume-desc.dark .resume-desc-information .resume-desc-information-header .resume-desc-information-header-item p{
+    color: white;
+    transition: linear 0.15s;
+}
+
+.resume-desc.dark .resume-desc-information-desc #resume-desc-information-desc-content-item-4 .resume-desc-information-desc-content-item-name .resume-desc-information-desc-content-item-name-link{
+    background-color: #1c1c1c;
+    color: #9c9c9c;
+}
+
+.resume-desc.dark .resume-desc-footer p{
+    color: #a6a6a6;
+}
+
+.resume-desc.dark .resume-desc-information-desc{
+    background-color: #0d0d0d;
+    transition: linear 0.15s;
+}
+
+.resume-desc .resume-desc-header{
+    display: flex;
+    align-items: center;
+    width: 93%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.resume-desc .resume-desc-header h1{
+    margin-right: 35px;
+    font-size: 40px;
+}
+
+.resume-desc .resume-desc-information{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    gap: 15px;
+    width: 94%;
+    margin: auto;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-header{
+    display: flex;
+    grid-column: 1/3;
+    margin-bottom: 20px;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-header .resume-desc-information-header-item{
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-header #resume-desc-information-header-item-2{
+    margin-left: 30px;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-header .resume-desc-information-header-item p{
+    font-size: 25px;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-header #resume-desc-information-header-item-1 img{
+    margin-right: 2px;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-header #resume-desc-information-header-item-2 img{
+    margin-right: 12px;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-header .resume-desc-information-header-item img{
+    width: 40px;
+}
+
+.resume-desc .resume-desc-information #resume-desc-information-item-1,
+.resume-desc .resume-desc-information #resume-desc-information-item-4,
+.resume-desc .resume-desc-information #resume-desc-information-item-5{
+    background-color: #fff4f4;
+}
+
+.resume-desc .resume-desc-information #resume-desc-information-item-2,
+.resume-desc .resume-desc-information #resume-desc-information-item-3,
+.resume-desc .resume-desc-information #resume-desc-information-item-6{
+    background-color: #eef5fa;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-item{
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-item p{
+    margin: 7px 0;
+    color: #5c6b7e;
+}
+
+.resume-desc .resume-desc-information .resume-desc-information-item h3 span{
+    color: #4e5f73;
+}
+
+.resume-desc .resume-desc-information-desc{
+    margin-top: 50px;
+    padding: 40px;
+    background-color: #f8fbfb;
+}
+
+.resume-desc .resume-desc-information-desc .resume-desc-information-desc-content{
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(2,1fr);
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-1 .resume-desc-information-desc-content-item-3-item-progress div{
+    width: 100%;
+    height: 7px;
+    background-color: #edf2f2;
+    border-radius: 14px;
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-1 .resume-desc-information-desc-content-item-3-item-progress div span{
+    width: 85%;
+    height: 100%;
+    background-color: #ff6464;
+    z-index: 50;
+    display: flex;
+    border-radius: 14px;
+}
+
+#resume-desc-information-desc-content-item-3 .resume-desc-information-desc-content-item-3-item-info{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 13px;
+}
+
+.resume-desc-information-desc .resume-desc-information-desc-content-item-3-item{
+    margin-bottom: 35px;
+}
+
+.resume-desc-information-desc #resume-desc-information-desc-content-item-1,
+.resume-desc-information-desc #resume-desc-information-desc-content-item-2{
+    margin-bottom: 20px;
+}
+
+.resume-desc-information-desc #resume-desc-information-desc-content-item-1 p,
+.resume-desc-information-desc #resume-desc-information-desc-content-item-2 p{
+    font-size: 25px;
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-2 .resume-desc-information-desc-content-item-3-item-progress div{
+    width: 100%;
+    height: 7px;
+    background-color: #edf2f2;
+    border-radius: 14px;
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-2 .resume-desc-information-desc-content-item-3-item-progress div span{
+    width: 55%;
+    height: 100%;
+    background-color: #9272d4;
+    z-index: 50;
+    display: flex;
+    border-radius: 14px;
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-3 .resume-desc-information-desc-content-item-3-item-progress div{
+    width: 100%;
+    height: 7px;
+    background-color: #edf2f2;
+    border-radius: 14px;
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-3 .resume-desc-information-desc-content-item-3-item-progress div span{
+    width: 65%;
+    height: 100%;
+    background-color: #5185d4;
+    z-index: 50;
+    display: flex;
+    border-radius: 14px;
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-4 .resume-desc-information-desc-content-item-3-item-progress div{
+    width: 100%;
+    height: 7px;
+    background-color: #edf2f2;
+    border-radius: 14px;
+}
+
+#resume-desc-information-desc-content-item-3 #resume-desc-information-desc-content-item-3-item-4 .resume-desc-information-desc-content-item-3-item-progress div span{
+    width: 72%;
+    height: 100%;
+    background-color: #ca56f2;
+    z-index: 50;
+    display: flex;
+    border-radius: 14px;
+}
+
+.resume-desc.dark .resume-desc-information-desc-content-item{
+    color: white;
+}
+
+.resume-desc .resume-desc-information-desc-content-item{
+    color: black;
+}
+
+.resume-desc-information-desc-content-item-res{
+    display: none;
+}
+
+.resume-desc-information-desc #resume-desc-information-desc-content-item-4 .resume-desc-information-desc-content-item-name{
+    padding: 10px;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.resume-desc-information-desc #resume-desc-information-desc-content-item-4 .resume-desc-information-desc-content-item-name .resume-desc-information-desc-content-item-name-link{
+    text-decoration: none;
+    color: inherit;
+    padding: 9px 20px;
+    background-color: #edf2f2;
+    color: #536377;
+    margin: 0 10px;
+    margin-bottom: 15px;
+    width: max-content;
+    border-radius: 7px;
+}
+
+.resume-desc .resume-desc-footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.resume-desc .resume-desc-footer p span{
+    color: #fa6e6e;
+}
+
+.resume-desc .resume-desc-footer p{
+    color: #4e5f74;
+}
+
+.resume-desc-information-header-res{
+    display: none;
+}
+
+@media screen and (max-width: 740px){
+    .resume-desc .resume-desc-information{
+        grid-template-columns: 1fr;
+    }
+    .resume-desc .resume-desc-information .resume-desc-information-header{
+        grid-column: 1/1;
+    }
+    .resume-desc .resume-desc-information .resume-desc-information-header #resume-desc-information-header-item-2{
+        display: none;
+    }
+    .resume-desc-information-header-res{
+        display: flex;
+    }
+    #resume-desc-information-header-item-3{
+        display: none;
+    }
+    #resume-desc-information-header-item-4{
+        display: flex;
+        align-items: center;
+    }
+    #resume-desc-information-header-item-4 img{
+        margin-right: 10px;
+        width: 50px;
+    }
+}
+
+@media screen and (max-width: 664px){
+    .resume-desc .resume-desc-information-desc .resume-desc-information-desc-content{
+        grid-template-columns: 1fr;
+    }
+    #resume-desc-information-desc-content-item-2{
+        display: none;
+    }
+    .resume-desc-information-desc-content-item-res{
+        display: block;
+        font-size: 25px;
+    }
+    .resume-desc .resume-desc-information .resume-desc-information-header .resume-desc-information-header-item p{
+        font-size: 17px;
+    }
+    .resume-desc .resume-desc-header h1{
+    font-size: 30px;
+    }
+}
